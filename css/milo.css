@@ -194,7 +194,7 @@ h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);font-weight:var(--weight-headi
 .profile-social a{display:grid;place-items:center;width:36px;height:36px;border-radius:var(--tool-radius)}
 .profile-social a:hover,.profile-social a:focus-visible{background:var(--soft);color:var(--accent)}
 .profile > .slogan:has(+ .profile-social){margin-bottom:12px}
-.about-heading .profile-social{margin-bottom:0}
+.about-heading .profile-social{justify-content:flex-start;margin:0 0 0 -13px}
 .about-heading .profile-social a{width:44px;height:44px}
 .navlinks{flex-wrap:wrap;min-width:0;max-width:100%}
 .navlinks a,.stats span,.archive-row span,.chips a>span,.recent span,.category span:first-child{overflow-wrap:anywhere}
